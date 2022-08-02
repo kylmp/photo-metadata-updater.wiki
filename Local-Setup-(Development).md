@@ -13,7 +13,7 @@ Steps:
  - `npm run build-ui` - builds vue frontend app into a new `public/` folder
  - `cp config.template.properties config.properties` - Copy the template config file into a real config file
 3. Edit the `config.properties` file, add you bing maps API key, and add the full path to your exiftool binary
- - If exiftool is available on your system PATH, then you do not need to edit the value (test this with `exiftool -ver`
+ - If exiftool is available on your system PATH, then you do not need to edit the value (test this with `exiftool -ver`)
 4. Start the app using `node photo-metadata-updater` - this will be accessible on http://localhost:8000
 5. (Optional) start the live development frontend using `npm run serve-ui` - this will be accessible on http://localhost:8080
  - Recommended if making changes to the frontend, this is a live reload server
